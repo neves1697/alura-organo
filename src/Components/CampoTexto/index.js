@@ -4,8 +4,8 @@ const CampoTexto = (props) => {
     
     return (
         <div className="campo-texto">
-            <label>{props.label}</label>
-            <input placeholder={props.placeholder}/>
+            <label required={props.obrigatorio}>{props.label}</label>
+            <input required={props.obrigatorio} placeholder={props.placeholder}/>
         </div>
     );
 }
